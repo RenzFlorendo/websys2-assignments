@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WEBSYS 2 — Renz Florendo</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #f5f3ee;
+      --surface: #ffffff;
+      --border: #e2ddd5;
+      --text: #1a1714;
+      --muted: #7a756e;
+      --accent-mid: #4a7a28;
+      --tag-bg: #eef4e8;
+      --tag-text: #2d5016;
+    }
+    body { background: var(--bg); color: var(--text); font-family: 'DM Sans', sans-serif; min-height: 100vh; }
+    .page { max-width: 680px; margin: 0 auto; padding: 72px 24px 80px; }
+    header { margin-bottom: 64px; animation: rise 0.6s ease both; }
+    .eyebrow { display: flex; align-items: center; gap: 10px; margin-bottom: 24px; }
+    .eyebrow-line { width: 32px; height: 1.5px; background: var(--accent-mid); }
+    .eyebrow-text { font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-mid); }
+    h1 { font-family: 'DM Serif Display', serif; font-size: clamp(36px, 8vw, 58px); font-weight: 400; line-height: 1.05; color: var(--text); margin-bottom: 16px; }
+    h1 em { font-style: italic; color: var(--accent-mid); }
+    .meta { display: flex; gap: 20px; align-items: center; margin-top: 20px; }
+    .meta-item { font-size: 13px; color: var(--muted); }
+    .meta-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--border); }
+    .list { display: flex; flex-direction: column; gap: 2px; }
+    .item { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 28px; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; text-decoration: none; color: inherit; transition: background 0.2s, border-color 0.2s, transform 0.2s; animation: rise 0.5s ease both; position: relative; }
+    .item:first-child { border-radius: 10px 10px 4px 4px; }
+    .item:last-child { border-radius: 4px 4px 10px 10px; }
+    .item:hover { background: #fafaf8; border-color: var(--accent-mid); transform: translateX(4px); z-index: 1; }
+    .item-left { display: flex; align-items: center; gap: 16px; flex: 1; min-width: 0; }
+    .badge { font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--tag-text); background: var(--tag-bg); border: 1px solid #c8ddb8; border-radius: 5px; padding: 4px 9px; white-space: nowrap; flex-shrink: 0; }
+    .item-title { font-size: 14px; font-weight: 500; color: var(--text); line-height: 1.4; }
+    .item-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .link-btn { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; color: var(--accent-mid); white-space: nowrap; flex-shrink: 0; transition: gap 0.2s; }
+    .item:hover .link-btn { gap: 10px; }
+    .link-btn svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+    .item:nth-child(1){animation-delay:.10s} .item:nth-child(2){animation-delay:.17s} .item:nth-child(3){animation-delay:.24s} .item:nth-child(4){animation-delay:.31s} .item:nth-child(5){animation-delay:.38s} .item:nth-child(6){animation-delay:.45s} .item:nth-child(7){animation-delay:.52s}
+    footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; animation: rise 0.5s 0.6s ease both; }
+    .footer-left { font-size: 12px; color: var(--muted); }
+    .footer-right { font-size: 12px; color: var(--muted); font-style: italic; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 520px) { .item { flex-direction: column; align-items: flex-start; gap: 12px; } .link-btn { align-self: flex-end; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="eyebrow">
+        <div class="eyebrow-line"></div>
+        <span class="eyebrow-text">Web Systems 2</span>
+      </div>
+      <h1>Repository<br/><em>Compilation</em></h1>
+      <div class="meta">
+        <span class="meta-item">Renz Florendo</span>
+        <div class="meta-dot"></div>
+        <span class="meta-item">GitHub Repositories</span>
+        <div class="meta-dot"></div>
+        <span class="meta-item">2026</span>
+      </div>
+    </header>
+
+    <div class="list">
+      <a class="item" href="https://github.com/RenzFlorendo/websys2" target="_blank" rel="noopener">
+        <div class="item-left">
+          <span class="badge">A — 05</span>
+          <div><div class="item-title">Assignment 5</div><div class="item-sub">RenzFlorendo / websys2</div></div>
+        </div>
+        <span class="link-btn">Open Repository<svg viewBox="0 0 14 14"><path d="M2 12L12 2M7 2h5v5"/></svg></span>
+      </a>
+
+      <a class="item" href="https://github.com/RenzFlorendo/Assignment6" target="_blank" rel="noopener">
+        <div class="item-left">
+          <span class="badge">A — 06</span>
+          <div><div class="item-title">Assignment 6</div><div class="item-sub">RenzFlorendo / Assignment6</div></div>
+        </div>
+        <span class="link-btn">Open Repository<svg viewBox="0 0 14 14"><path d="M2 12L12 2M7 2h5v5"/></svg></span>
+      </a>
+
+      <a class="item" href="https://github.com/RenzFlorendo/Student-Portal" target="_blank" rel="noopener">
+        <div class="item-left">
+          <span class="badge">F — 01</span>
+          <div><div class="item-title">Finals Activity — CRUD using DB Facade</div><div class="item-sub">RenzFlorendo / Student-Portal</div></div>
+        </div>
+        <span class="link-btn">Open Repository<svg viewBox="0 0 14 14"><path d="M2 12L12 2M7 2h5v5"/></svg></span>
+      </a>
+
+      <a class="item" href="https://github.com/RenzFlorendo/Lesson-10" target="_blank" rel="noopener">
+        <div class="item-left">
+          <span class="badge">F — 02</span>
+          <div><div class="item-title">Activity Finals — Using ORM</div><div class="item-sub">RenzFlorendo / Lesson-10</div></div>
+        </div>
+        <span class="link-btn">Open Repository<svg viewBox="0 0 14 14"><path d="M2 12L12 2M7 2h5v5"/></svg></span>
+      </a>
+
+      <a class="item" href="https://github.com/RenzFlorendo/uploadfile" target="_blank" rel="noopener">
+        <div class="item-left">
+          <span class="badge">F — 03</span>
+          <div><div class="item-title">Activity — File Uploading Single / Multiple</div><div class="item-sub">RenzFlorendo / uploadfile</div></div>
+        </div>
+        <span class="link-btn">Open Repository<svg viewBox="0 0 14 14"><path d="M2 12L12 2M7 2h5v5"/></svg></span>
+      </a>
+
+      <a class="item" href="https://github.com/RenzFlorendo/Qrcode" target="_blank" rel="noopener">
+        <div class="item-left">
+          <span class="badge">F — 04</span>
+          <div><div class="item-title">Final Assignment — QR Code for Student Data</div><div class="item-sub">RenzFlorendo / Qrcode</div></div>
+        </div>
+        <span class="link-btn">Open Repository<svg viewBox="0 0 14 14"><path d="M2 12L12 2M7 2h5v5"/></svg></span>
+      </a>
+
+      <a class="item" href="https://github.com/RenzFlorendo/Graph" target="_blank" rel="noopener">
+        <div class="item-left">
+          <span class="badge">F — 05</span>
+          <div><div class="item-title">Graph Dashboard</div><div class="item-sub">RenzFlorendo / Graph</div></div>
+        </div>
+        <span class="link-btn">Open Repository<svg viewBox="0 0 14 14"><path d="M2 12L12 2M7 2h5v5"/></svg></span>
+      </a>
+    </div>
+
+    <footer>
+      <span class="footer-left">Renz Florendo · WEBSYS 2 · 2026</span>
+      <span class="footer-right">Compilation of GitHub Repository Links</span>
+    </footer>
+  </div>
+</body>
+</html>
